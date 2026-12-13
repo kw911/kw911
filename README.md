@@ -1,6 +1,5 @@
 # Hi, I'm Kai Wen 👋
 
-[![CI](https://github.com/kw911/kw911/actions/workflows/ci.yml/badge.svg)](https://github.com/kw911/kw911/actions/workflows/ci.yml)
 ![Python](https://img.shields.io/badge/python-3.9%2B-blue)
 ![License](https://img.shields.io/badge/license-MIT-green)
 
@@ -52,6 +51,10 @@ $ devkit csv2md samples/example.csv --align center
 ```bash
 python tests/test_devkit.py     # run the test suite (stdlib only)
 ```
+
+## Contributing
+
+Contributions are welcome — see [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## License
 

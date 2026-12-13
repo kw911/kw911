@@ -1,16 +1,29 @@
-## Hi there 👋
+# Hi, I'm Kai Wen 👋
 
-<!--
-**kw911/kw911** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I build small, focused open-source tools — mostly around automation, AI tooling and developer productivity.
 
-Here are some ideas to get you started:
+## Featured project
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### [csv2md](tools/csv2md.py)
+
+A tiny, dependency-free **CSV → Markdown table** converter in pure Python.
+It escapes pipes, pads columns, supports alignment and cell truncation, and runs on the standard library alone.
+
+```bash
+python tools/csv2md.py samples/example.csv --align center
+```
+
+Result:
+
+| name   | language | stars |
+| :---:  | :---:    | :---: |
+| kw911  | Python   | 0     |
+| csv2md | Markdown | 0     |
+
+## Tech
+
+`Python` · `PowerShell` · `Git` · `ComfyUI`
+
+## About
+
+This repository is also my GitHub profile README — the small projects and utilities I maintain live here.

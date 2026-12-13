@@ -10,4 +10,4 @@ All notable changes to this project are documented here.
 - `devkit jsonfmt` — pretty-print, sort keys, or minify JSON.
 - `devkit dedupe` — remove duplicate lines while preserving order.
 - `devkit hashfile` — compute a file digest (sha256 by default).
-- Stdlib-only test suite and a GitHub Actions CI workflow.
+- Stdlib-only test suite.

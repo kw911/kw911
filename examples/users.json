@@ -1,0 +1,5 @@
+[
+  {"name": "Ada Lovelace", "role": "maintainer", "lang": "Python"},
+  {"name": "Linus Torvalds", "role": "maintainer", "lang": "C"},
+  {"name": "Grace Hopper", "role": "contributor", "lang": "COBOL"}
+]
